@@ -5,6 +5,7 @@ import org.springframework.stereotype.Service;
 
 @Service("credit-card")
 @Slf4j
+@CustomPaymentQualifier(PaymentType.CREDIT_CARD)
 public class CreditCardPaymentServiceImpl implements PaymentService{
 
     @Override

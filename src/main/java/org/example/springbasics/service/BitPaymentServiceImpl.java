@@ -5,6 +5,7 @@ import org.springframework.stereotype.Service;
 
 @Service("bit")
 @Slf4j
+@CustomPaymentQualifier(PaymentType.BIT)
 public class BitPaymentServiceImpl implements PaymentService {
     @Override
     public String pay(int amount, String mode, String sender, String receiver) {
